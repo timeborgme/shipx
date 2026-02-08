@@ -1,0 +1,15 @@
+{
+  "name": "ShipX",
+  "tagline": "Write code faster with AI-powered suggestions",
+  "problem": "Writing repetitive or hard-to-debug code can be a developer's worst nightmare.",
+  "features": [
+    "Code completion",
+    "Debugging hints",
+    "Automated testing"
+  ],
+  "tech": "Node.js",
+  "files": [
+    "index.js",
+    "lib/autocomplete.js"
+  ]
+}

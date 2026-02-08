@@ -1,0 +1,16 @@
+{
+  "name": "shipx",
+  "version": "0.1.0",
+  "description": "Write code faster with AI-powered suggestions",
+  "type": "module",
+  "bin": {
+    "shipx": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "commander": "^12.0.0"
+  }
+}
